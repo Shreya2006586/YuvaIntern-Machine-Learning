@@ -9,7 +9,7 @@ This repository contains the tasks completed during my Yuva Intern Machine Learn
 - Also checked for the missing values
 - Visualized the dataset 
 
-##Task 2: Data Preparation – Laptop Price Dataset
+Task 2: Data Preparation – Laptop Price Dataset
 
 Dataset: Laptop Data (laptop_data.csv) – Kaggle
 
